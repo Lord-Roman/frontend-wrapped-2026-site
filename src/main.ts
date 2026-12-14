@@ -1,7 +1,8 @@
-import * as Vue from 'vue/dist/vue.esm-bundler.js';
-import { mountWrapped } from './app.js';
-import report from './wrapped-2026.json';
-import content from './content.json';
-import './styles.css';
+import { createApp } from 'vue'
+import App from './App.vue'
+import { count } from './directives/count'
+import { year } from './data/metrics'
+import './styles/main.css'
 
-mountWrapped(Vue, report, content);
+document.title = `Frontend Wrapped ${year}`
+createApp(App).directive('count', count).mount('#app')
