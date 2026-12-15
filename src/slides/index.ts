@@ -16,7 +16,7 @@ import type { SlideDefinition } from '../types/presentation'
 export const slides: SlideDefinition[] = [
   { key: 'cover', eyebrow: 'PERSONAL YEAR IN REVIEW', title: 'Frontend Wrapped', component: CoverSlide },
   { key: 'repos', eyebrow: 'MULTIBRAND DEVELOPMENT', title: 'Один разработчик. Множество проектов.', component: RepositoriesSlide },
-  { key: 'mrs', eyebrow: 'MERGE REQUESTS', title: 'Ready to merge', component: MergeRequestsSlide },
+  // { key: 'mrs', eyebrow: 'MERGE REQUESTS', title: 'Ready to merge', component: MergeRequestsSlide },
   { key: 'tags', eyebrow: 'TAG ACTIVITY', title: 'Не всё проходит через MR', component: TagsSlide },
   { key: 'issues', eyebrow: 'YOUTRACK', title: 'Mission completed', component: YouTrackSlide },
   { key: 'activity', eyebrow: 'DAILY ACTIVITY', title: 'В среднем за день', component: DailyActivitySlide },

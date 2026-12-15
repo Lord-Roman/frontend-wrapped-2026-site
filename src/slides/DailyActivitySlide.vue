@@ -10,7 +10,7 @@ import { int, decimal } from '../utils/format'
       <path d="M0 150h400" class="baseline"/>
     </svg>
   </div>
-  <h1 class="slide-title reveal">В среднем за день<span class="lime">.</span>
+  <h1 class="slide-title reveal">Работа каждый день<span class="lime">.</span>
   </h1>
   <div class="activity-main reveal" style="--i:1">
     <div class="activity-number lime">{{decimal(repoTotal/Math.max(activeDays,1))}}</div>

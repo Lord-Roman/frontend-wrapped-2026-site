@@ -4,11 +4,11 @@ import { int, short, barWidth } from '../utils/format'
 </script>
 
 <template>
-  <h1 class="slide-title compact-title reveal">Один разработчик.<br>Множество проектов<span class="lime">.</span>
+  <h1 class="slide-title compact-title reveal">Именно столько проектов.<br>было за этот год<span class="lime">.</span>
   </h1>
   <div class="repos-body">
     <div class="repos-left">
-      <div class="repo-hero reveal" style="--i:1"><strong class="lime" v-count="g.activeRepositories">{{int(g.activeRepositories)}}</strong><span>Репозиториев</span>
+      <div class="reveal" style="--i:1"><strong class="hero-number lime" v-count="g.activeRepositories">{{int(g.activeRepositories)}}</strong><span class="hero-label">Репозиториев</span>
       </div>
       <div class="repo-hero second reveal" style="--i:2"><strong class="violet" v-count="repoTotal">{{int(repoTotal)}}</strong><span>Коммитов с учётом всех репозиториев</span>
       </div>

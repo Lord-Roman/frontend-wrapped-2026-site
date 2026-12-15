@@ -4,7 +4,7 @@ import { int } from '../utils/format'
 </script>
 
 <template>
-  <h1 class="slide-title reveal">Не всё проходит через MR<span class="lime">.</span>
+  <h1 class="slide-title reveal">Релизы это наше всё<span class="lime">.</span>
   </h1>
   <div class="tags-body">
     <div class="hero-panel reveal" style="--i:1">
@@ -16,7 +16,10 @@ import { int } from '../utils/format'
         </svg>
       </div>
       <div class="hero-number lime" v-count="t.totalCreatedByMe">{{int(t.totalCreatedByMe)}}</div>
-      <div class="hero-label">Созданных тегов</div>
+      <div>
+        <div class="hero-label">Созданных тегов</div>
+        <div class="hero-label">И выпущенных релизов</div>
+      </div>
       <div class="metric-label">В {{Object.keys(t.byProject??{}).length}} репозиториях</div>
     </div>
     <div class="tag-grid">

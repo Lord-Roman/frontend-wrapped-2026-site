@@ -18,7 +18,7 @@ import { authorName, year, date } from '../data/metrics'
     <div v-if="authorName" class="cover-author reveal">{{authorName}}</div>
     <div class="hero-kicker reveal">FRONTEND WRAPPED</div>
     <div class="cover-year reveal" style="--i:1">{{year}}</div>
-    <h1 class="reveal" style="--i:2">A year in code<span class="lime">.</span>
+    <h1 class="reveal" style="--i:2">Код за один год<span class="lime">.</span>
     </h1>
     <p class="lead reveal" style="--i:3">Один год. Множество проектов. Тысячи изменений.</p>
   </div>

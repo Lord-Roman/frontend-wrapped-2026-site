@@ -22,7 +22,7 @@ const queryHref = makeYouTrackUrl(content.youtrackUrl, issueQuery)
       <div class="donut-layout">
         <svg viewBox="0 0 200 200" class="donut" role="img" :aria-label="pct(elevated,issues)+' процентов повышенного приоритета'">
           <circle cx="100" cy="100" r="76" fill="none" stroke="#292637" stroke-width="24"/>
-          <circle v-for="s in segments.filter(x=>x.length>0)" :key="s.name" cx="100" cy="100" r="76" fill="none" :stroke="s.color" stroke-width="24" :stroke-dasharray="Math.max(0,s.length-3)+' '+(circumference-Math.max(0,s.length-3))" :stroke-dashoffset="-s.offset" transform="rotate(-90 100 100)"/><text x="100" y="102" class="donut-value">{{pct(elevated,issues)}}%</text><text x="100" y="119" class="donut-caption">выше обычного</text>
+          <circle v-for="s in segments.filter(x=>x.length>0)" :key="s.name" cx="100" cy="100" r="76" fill="none" :stroke="s.color" stroke-width="24" :stroke-dasharray="Math.max(0,s.length-3)+' '+(circumference-Math.max(0,s.length-3))" :stroke-dashoffset="-s.offset" transform="rotate(-90 100 100)"/><text x="100" y="102" class="donut-value">{{pct(elevated,issues)}}%</text><text x="100" y="119" class="donut-caption">задач с</text><text x="100" y="130" class="donut-caption">высоким приоритетом</text>
         </svg>
         <div class="legend">
           <div v-for="p in priorities" :key="p.name"><span class="legend-dot" :style="{background:p.color}"></span><span>{{p.name}}</span><b>{{int(p.value)}}</b>
