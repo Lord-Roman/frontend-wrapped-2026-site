@@ -6,6 +6,10 @@ import YouTrackSlide from './YouTrackSlide.vue'
 import DailyActivitySlide from './DailyActivitySlide.vue'
 import CodeChangesSlide from './CodeChangesSlide.vue'
 import SummarySlide from './SummarySlide.vue'
+import KrediskaLaunchesSlide from './KrediskaLaunchesSlide.vue'
+import BrandsSlide from './BrandsSlide.vue'
+import ArchitectureSlide from './ArchitectureSlide.vue'
+import SiteQualitySlide from './SiteQualitySlide.vue'
 import AchievementsSlide from './AchievementsSlide.vue'
 import GrowthSlide from './GrowthSlide.vue'
 import NextYearSlide from './NextYearSlide.vue'
@@ -22,6 +26,10 @@ export const slides: SlideDefinition[] = [
   { key: 'activity', eyebrow: 'DAILY ACTIVITY', title: 'В среднем за день', component: DailyActivitySlide },
   { key: 'lines', eyebrow: 'THE CODE YOU LEFT BEHIND', title: 'Между строк', component: CodeChangesSlide },
   { key: 'numbers', eyebrow: 'THE NUMBERS', title: 'Мой год в цифрах', component: SummarySlide },
+  { key: 'krediska-launches', eyebrow: 'Главные достижения', title: 'Важные релизы', component: KrediskaLaunchesSlide },
+  { key: 'brands', eyebrow: 'Мои релизы', title: 'Всё это я сделал для четырёх брендов', component: BrandsSlide },
+  { key: 'architecture', eyebrow: 'GitLab CI/CD', title: 'Сборка стала в 4 раза быстрее', component: ArchitectureSlide },
+  { key: 'site-quality', eyebrow: 'Динамика ИКС', title: 'Рост индекса качества сайта', component: SiteQualitySlide },
   { ...editorial('achievements'), component: AchievementsSlide },
   { ...editorial('growth'), component: GrowthSlide },
   { ...editorial('next'), component: NextYearSlide },
