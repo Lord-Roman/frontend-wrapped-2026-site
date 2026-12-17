@@ -13,7 +13,7 @@ import SiteQualitySlide from './SiteQualitySlide.vue'
 import AchievementsSlide from './AchievementsSlide.vue'
 import GrowthSlide from './GrowthSlide.vue'
 import NextYearSlide from './NextYearSlide.vue'
-import { editorial } from '../data/metrics'
+import { editorial, year } from '../data/metrics'
 import type { SlideDefinition } from '../types/presentation'
 
 // Порядок показа: переставляй элементы, чтобы менять порядок слайдов.
@@ -32,5 +32,5 @@ export const slides: SlideDefinition[] = [
   { key: 'site-quality', eyebrow: 'Динамика ИКС', title: 'Рост индекса качества сайта', component: SiteQualitySlide },
   { ...editorial('achievements'), component: AchievementsSlide },
   { ...editorial('growth'), component: GrowthSlide },
-  { ...editorial('next'), component: NextYearSlide },
+  { key: 'next', eyebrow: 'Frontend Wrapped', title: `Продолжаем работать и ждём ${year + 1}`, component: NextYearSlide },
 ]

@@ -260,7 +260,7 @@ button:disabled {
   align-items:flex-start;
   gap:clamp(6px,1.2cqw,20px);
 }
-.slide-cover {
+.slide-cover,.slide-next {
   background:radial-gradient(ellipse at 78% 50%,#352753 0%,transparent 49%),#101019;
 }
 .hero-kicker {
@@ -756,38 +756,9 @@ button:disabled {
   line-height:1.35;
   overflow-wrap:anywhere;
 }
-.slide-achievements .editorial-card {
-  position:relative;
-  isolation:isolate;
-  overflow:hidden;
-}
-.slide-achievements .editorial-card::before {
-  content:'';
-  position:absolute;
-  z-index:-1;
-  inset:-10px;
-  background:linear-gradient(#100d215c,#100d21d9 48%,#100d21ed),var(--screenshot) var(--position,center)/cover;
-  filter:blur(clamp(2px,.24cqw,4px));
-}
-.slide-achievements .editorial-card:nth-child(1) {
-  --screenshot:url('../assets/krediska/blog.webp');
-}
-.slide-achievements .editorial-card:nth-child(2) {
-  --screenshot:url('../assets/gitlab-pipelines.png');
-  --position:7% center;
-}
-.slide-achievements .editorial-card:nth-child(3) {
-  --screenshot:url('../assets/site-quality-2026.jpg');
-}
-.slide-achievements .editorial-card p {
-  color:#eeeaf6;
-}
 .draft-label {
   color:var(--yellow);
   font-size:11px;
-}
-.slide-next {
-  background:radial-gradient(ellipse at 80% 0%,#343d20,transparent 58%),#14111f;
 }
 .navigation {
   display:flex;
@@ -1130,7 +1101,7 @@ button:disabled {
 .progress button.current:hover {
   background:var(--lime);
 }
-.slide-cover {
+.slide-cover,.slide-next {
   overflow:hidden;
 }
 .cover-art {
